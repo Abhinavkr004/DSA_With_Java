@@ -1,4 +1,4 @@
-import java.util.Arrays;
+import java.util.*;
 
 // Use this algorithm when there are large amount of elements present in array
 class MergeSort {
