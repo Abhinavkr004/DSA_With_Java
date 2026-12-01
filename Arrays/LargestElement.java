@@ -7,7 +7,7 @@ public class LargestElement {
 				largest = arr[i];
 			}
 		}
-		System.out.println("Largest element of your array is: " + largest);
+		System.out.println(largest);
 	}
 }
 // Time Complexity : O(n)
