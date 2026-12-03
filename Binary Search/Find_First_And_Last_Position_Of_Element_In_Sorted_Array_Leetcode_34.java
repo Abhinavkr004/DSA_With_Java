@@ -47,4 +47,4 @@ class Find_First_And_Last_Position_Of_Element_In_Sorted_Array_Leetcode_34 {
 }
 
 // Time Complexity : O(log n)*2
-// Space Complexity : O(2) for upperBound and lowerBound (constant space)
+// Space Complexity : O(1) for upperBound and lowerBound (constant space)
