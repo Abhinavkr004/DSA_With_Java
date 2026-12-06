@@ -1,4 +1,5 @@
 class Container_With_Most_Water_Leetcode_11{
+    // Optimal Solution
     public static int maxArea(int[] height){
         int left = 0;
         int right = height.length-1;
