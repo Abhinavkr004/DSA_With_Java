@@ -1,4 +1,5 @@
 public class Best_Time_To_Buy_And_Sell_Stock_Leetcode_121 {
+    // Pattern : Two Pointers
     public static int maxProfit(int[] prices) {
         int MaxProfit = 0;
         int bestBuy = prices[0];
