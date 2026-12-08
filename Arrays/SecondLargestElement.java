@@ -1,6 +1,6 @@
 public class SecondLargestElement {
 	public static void main(String[] args) {
-		// Bruteforce approach
+		// Brute force approach
 //		int[] arr = {5,4,3,2,1,6};
 //		int largest = arr[0];
 //		for(int i = 0 ; i < arr.length; i++) {
