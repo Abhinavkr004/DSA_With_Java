@@ -1,6 +1,4 @@
-import java.util.Scanner;
-import java.util.HashMap;
-import java.util.ArrayList;
+import java.util.*;
 public class Find_All_Repeating_Elements_In_An_Array {
     public static ArrayList<Integer> findDistinct(int[] nums){
         ArrayList<Integer> list = new ArrayList<>();
