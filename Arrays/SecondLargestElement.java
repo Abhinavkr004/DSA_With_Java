@@ -17,7 +17,8 @@ public class SecondLargestElement {
 //		}
 //		System.out.println("Second Largest element is: " + sLargest);
 		
-		//Optimal approach
+		// Optimal approach
+		// for Second Largest 
 		int [] arr = {5,4,3,2,1,7,7,6,6};
 		int largest = arr[0];
 		int sLargest = Integer.MIN_VALUE;
@@ -34,7 +35,8 @@ public class SecondLargestElement {
 			System.out.println(-1);
 		}
 		System.out.println("Second Largest element of your array is: " + sLargest);
-		
+
+		// for Second Smallest
 		int [] arr2 = {5,4,3,2,1,7,7,6,6};
 		int smallest = arr[0];
 		int sSmallest = Integer.MIN_VALUE;
