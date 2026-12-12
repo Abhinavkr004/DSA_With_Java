@@ -1,4 +1,5 @@
 import java.util.Arrays;
+// Transpose and reverse
 class Rotate_Image_Leetcode_48 {
     public static void rotate(int[][] matrix) {
         int n = matrix.length;
