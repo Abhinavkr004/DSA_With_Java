@@ -1,4 +1,4 @@
-import java.util.Arrays;
+import java.util.*;
 public class Plus_One_Leetcvode_66 {
     public static int[] plusOne(int[] nums){
         for(int i = nums.length-1 ; i >= 0 ;  i--){
