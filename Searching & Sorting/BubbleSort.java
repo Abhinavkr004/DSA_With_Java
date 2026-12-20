@@ -1,5 +1,5 @@
 import java.util.Arrays;
-
+// Why use this :- when there are smaller amount of elements present in an array,Simply use this 
 class BubbleSort {
     public static void main(String[] args) {
         int[] arr = {4,3,2,5,1};
@@ -15,5 +15,5 @@ class BubbleSort {
         System.out.println(Arrays.toString(arr));
     }    
 }
-// TC :O(n^2)
-// SC : O(1)
+// Time Complexity :O(n^2)
+// Space Complexity : O(1)

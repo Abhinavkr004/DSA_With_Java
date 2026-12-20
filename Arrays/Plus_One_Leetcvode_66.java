@@ -1,4 +1,4 @@
-import java.util.Arrays;
+import java.util.*;
 public class Plus_One_Leetcvode_66 {
     public static int[] plusOne(int[] nums){
         for(int i = nums.length-1 ; i >= 0 ;  i--){
@@ -20,3 +20,5 @@ public class Plus_One_Leetcvode_66 {
         System.out.println(Arrays.toString(res));
     }
 }
+// Time Complexity : O(n)
+// Space Complexity : O(1)

@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-// Used when there are large amount of elements present
+// Use this algorithm when there are large amount of elements present in array
 class MergeSort {
     public static void Merge(int [] arr , int low, int mid, int high) {
 		int n1 = mid - low + 1;
@@ -58,5 +58,5 @@ class MergeSort {
         System.out.println(Arrays.toString(arr));
     }    
 }
-// TC : O(n logn)
-// SC : O(n)
+// Time Complexity : O(n logn)
+// Space Complexity : O(n)

@@ -2,6 +2,7 @@ import java.util.Arrays;
 import java.util.ArrayList;
 import java.util.List;
 
+//Optimal Approach
 class ThreeSum_Leetcode_15 {
     public static List<List<Integer>> threeSum(int[] nums){
         List<List<Integer>> list = new ArrayList<>();
@@ -36,3 +37,5 @@ class ThreeSum_Leetcode_15 {
         System.out.println(list);
     }
 }
+// Time Complexity : O(nlogn) + O(n)
+// Space Complexity : O(1) 

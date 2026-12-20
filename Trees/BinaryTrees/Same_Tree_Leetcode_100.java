@@ -41,5 +41,5 @@ public class Same_Tree_Leetcode_100 {
     }
 }
 
-// TC : O(n)
-// SC : O(n) beacuse recursion is taking auxiliary space here
+// Time Complexity : O(n)
+// Space Complexity : O(n) beacuse recursion is taking auxiliary space here

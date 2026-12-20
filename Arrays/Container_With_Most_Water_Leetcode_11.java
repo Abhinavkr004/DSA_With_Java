@@ -1,4 +1,5 @@
 class Container_With_Most_Water_Leetcode_11{
+    // Optimal Solution
     public static int maxArea(int[] height){
         int left = 0;
         int right = height.length-1;
@@ -24,5 +25,5 @@ class Container_With_Most_Water_Leetcode_11{
 }
 
 // Using Two pointers Approach
-// TC : O(n)
-// SC : O(1)
+// Time Complexity : O(n)
+// Space Compplexity : O(1)
