@@ -23,7 +23,6 @@ class Container_With_Most_Water_Leetcode_11{
         System.out.println(res);
     }
 }
-
 // Using Two pointers Approach
 // Time Complexity : O(n)
 // Space Compplexity : O(1)
