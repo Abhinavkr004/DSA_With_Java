@@ -22,6 +22,5 @@ public class Majority_Element_Leetcode_169 {
         System.out.println(res);
     }
 }
-
 // Time Complexity : O(n)
 // Space Complexity : O(1)
