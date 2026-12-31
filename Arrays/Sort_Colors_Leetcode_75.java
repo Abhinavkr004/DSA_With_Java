@@ -1,7 +1,6 @@
 import java.util.Arrays;
 
 public class Sort_Colors_Leetcode_75 {
-
 	public static void main(String[] args) {
 		//Brute force approach
 		int [] nums = {1,0,2,2,1,1,2,0,0,2,0,1};
